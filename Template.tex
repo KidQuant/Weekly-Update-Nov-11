@@ -154,20 +154,20 @@
 \begin{frame}{Computational Issues}
 	Running reinforcement learning (RL) algorithms with decision transformers (DT) across many different states introduces several computational challenges, such as,
 	\begin{itemize}
-		\item \textbf{High Memory Requirements:} Significant amounts of memory is required storing and processing trajectories.
+		\item \textbf{High Memory Requirements:} Significant amounts of memory are required for storing and processing trajectories.
 		\item \textbf{Data Inefficiencies:} Many different states demand more samples to cover the space adequately, compounding dataset size and training time.
 		\item \textbf{Sequence Alignment and Temporal Credit Assignment:} The more states the DT has, aligning and credit outcomes to earlier actions becomes computationally more difficult.
-		\item \textbf{Model Size and Training Cost:} DT, may need larger transformer models, which require more computational resources, longer training times, and powerful hardware.
+		\item \textbf{Model Size and Training Cost:} DT may need larger transformer models, which require more computational resources, longer training times, and powerful hardware.
 	\end{itemize}
 \end{frame}
 
 \begin{frame}{High Performance Computing}
-	High performance computing (HPC) can significantly accelerate research on RL for portfolio optimization, especially when using compuationally demanding models like decision transformers in complex regimes.
+	High-performance computing (HPC) can significantly accelerate research on RL for portfolio optimization, especially when using computationally demanding models like decision transformers in complex regimes.
 	\begin{itemize}
 		\item \textbf{Parallelization and Speed:} HPC environments allows computational to be distributed across many CPUs and GPUs, drastically reducing the time for training RL models and grid searches over hyperparameters.
 		\item \textbf{Larger Models and Datasets:} We can train deeper transformer architectures and process longer trajectories or higher-dimensional state spaces, overcoming the memory and compute limits of a regular PC.
 
-		\item \textbf{Handling Frictions and Constraints:} Simulating realistic trading frictions (transaction costs, slippage, etc.) requires substaintial computation and state tracking.
+		\item \textbf{Handling Frictions and Constraints:} Simulating realistic trading frictions (transaction costs, slippage, etc.) requires substantial computation and state tracking.
 	\end{itemize}
 \end{frame}
 
